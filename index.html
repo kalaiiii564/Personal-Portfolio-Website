@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal Portfolio of Kalaivani Murugan — B.Tech AI & DS Student and Full Stack Web Developer skilled in HTML, CSS, JavaScript, React.js, Tailwind CSS, Node.js, Express.js, MySQL, and Machine Learning." />
+  <title>Kalaivani Murugan — Web Developer &amp; AI/DS Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Kalaivani Murugan Portfolio Home">
+        <span class="brand-mark" aria-hidden="true">KM</span>
+        <span class="brand-text">Kalaivani<span class="brand-accent">.dev</span></span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">About Me</a></li>
+          <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+          <li><a href="#skills" class="nav-link" data-section="skills">Technical Skills</a></li>
+          <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch color theme" title="Toggle Light / Dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="btn btn-sm btn-outline nav-resume-btn" id="openResumeBtn">
+          Resume
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="brand-text">Kalaivani<span class="brand-accent">.dev</span></span>
+      <button type="button" class="icon-btn" id="closeDrawerBtn" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#home" class="mobile-nav-link" data-section="home">Home</a></li>
+      <li><a href="#about" class="mobile-nav-link" data-section="about">About Me</a></li>
+      <li><a href="#education" class="mobile-nav-link" data-section="education">Education</a></li>
+      <li><a href="#skills" class="mobile-nav-link" data-section="skills">Technical Skills</a></li>
+      <li><a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a></li>
+      <li><a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a></li>
+    </ul>
+    <div class="drawer-footer">
+      <button type="button" class="btn btn-primary btn-block" id="mobileResumeBtn">View Interactive Resume</button>
+    </div>
+  </aside>
+
+  <main>
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="section hero-section">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech AI &amp; DS Student &bull; Open to Software &amp; Web Roles</span>
+          </div>
+
+          <h1 class="hero-title">
+            Transforming ideas into <span class="gradient-text">user-friendly</span> full-stack web solutions.
+          </h1>
+
+          <p class="hero-role">
+            Hi, I&apos;m <strong>Kalaivani Murugan</strong> — <span class="typed-role" id="typedRole">B.Tech AI &amp; DS Student | Web Developer</span><span class="cursor" aria-hidden="true">|</span>
+          </p>
+
+          <p class="hero-summary">
+            Passionate Web Developer and aspiring AI &amp; Data Science professional based in Mumbai, with hands-on experience across frontend interfaces, Node.js &amp; Express.js APIs, MySQL databases, and machine learning projects.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              Explore Projects
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+            <button type="button" class="btn btn-ghost" id="heroResumeBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+              Resume
+            </button>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">2</span>
+              <span class="metric-label">Web Internships</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">6+</span>
+              <span class="metric-label">Projects Built</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value">8</span>
+              <span class="metric-label">Certifications</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric-item">
+              <span class="metric-value" id="apiStatusBadge">Checking...</span>
+              <span class="metric-label">Backend Runtime</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="code-window" aria-label="Developer profile specification card">
+            <div class="code-window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot-red"></span>
+                <span class="dot-amber"></span>
+                <span class="dot-green"></span>
+              </div>
+              <span class="window-title">kalaivani.profile.json</span>
+              <span class="window-badge">LIVE</span>
+            </div>
+            <pre class="code-body"><code><span class="tk-punct">{</span>
+  <span class="tk-key">"name"</span><span class="tk-punct">:</span> <span class="tk-str">"Kalaivani Murugan"</span><span class="tk-punct">,</span>
+  <span class="tk-key">"degree"</span><span class="tk-punct">:</span> <span class="tk-str">"B.Tech AI &amp; Data Science"</span><span class="tk-punct">,</span>
+  <span class="tk-key">"location"</span><span class="tk-punct">:</span> <span class="tk-str">"Sion Koliwada, Mumbai-22"</span><span class="tk-punct">,</span>
+  <span class="tk-key">"frontend"</span><span class="tk-punct">:</span> <span class="tk-punct">[</span><span class="tk-str">"HTML5"</span><span class="tk-punct">,</span> <span class="tk-str">"CSS3"</span><span class="tk-punct">,</span> <span class="tk-str">"JavaScript"</span><span class="tk-punct">,</span> <span class="tk-str">"React.js"</span><span class="tk-punct">,</span> <span class="tk-str">"Tailwind"</span><span class="tk-punct">],</span>
+  <span class="tk-key">"backend"</span><span class="tk-punct">:</span> <span class="tk-punct">[</span><span class="tk-str">"Node.js"</span><span class="tk-punct">,</span> <span class="tk-str">"Express.js"</span><span class="tk-punct">,</span> <span class="tk-str">"REST API"</span><span class="tk-punct">,</span> <span class="tk-str">"MySQL"</span><span class="tk-punct">],</span>
+  <span class="tk-key">"languages"</span><span class="tk-punct">:</span> <span class="tk-punct">[</span><span class="tk-str">"English"</span><span class="tk-punct">,</span> <span class="tk-str">"Hindi"</span><span class="tk-punct">,</span> <span class="tk-str">"Marathi"</span><span class="tk-punct">,</span> <span class="tk-str">"Tamil"</span><span class="tk-punct">],</span>
+  <span class="tk-key">"github"</span><span class="tk-punct">:</span> <span class="tk-str">"github.com/kalaiiii564"</span><span class="tk-punct">,</span>
+  <span class="tk-key">"openToOpportunities"</span><span class="tk-punct">:</span> <span class="tk-bool">true</span>
+<span class="tk-punct">}</span></code></pre>
+            <div class="code-window-footer">
+              <span>REST API: <code>/api/projects</code> &amp; <code>/api/contact</code></span>
+              <button type="button" class="copy-mini-btn" id="copyEmailHero" data-copy="kalaivanimurugan63@gmail.com">
+                Copy Email
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / About Me</span>
+          <h2 class="section-title">Web developer &amp; aspiring AI &amp; Data Science professional</h2>
+          <p class="section-subtitle">
+            Building responsive applications, integrating REST APIs, and exploring artificial intelligence.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card about-narrative reveal">
+            <div class="about-avatar-row">
+              <div class="avatar-monogram" aria-hidden="true">KM</div>
+              <div>
+                <h3 class="about-name">Kalaivani Murugan</h3>
+                <p class="about-tagline">B.Tech AI &amp; DS Student &bull; Web Developer</p>
+              </div>
+            </div>
+
+            <p>
+              I&apos;m a passionate Web Developer and aspiring AI &amp; Data Science professional with a strong interest in building innovative and user-friendly applications. I have practical experience in frontend and backend development, API integration, database management, and version control.
+            </p>
+            <p>
+              I enjoy transforming ideas into real-world solutions through responsive designs and efficient development. Through internships at <strong>A2Tech Consultants</strong> and <strong>CodeAlpha</strong>, as well as building full-stack marketplaces and machine learning projects, I&apos;m always eager to learn new technologies and contribute to impactful software and AI solutions.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-box">
+                <span class="highlight-icon" aria-hidden="true">&#9889;</span>
+                <div>
+                  <strong>A2Tech Consultants (3 Months, 2025)</strong>
+                  <p>Developed the A2Tech Consultants website using HTML, CSS, JavaScript, Bootstrap, REST APIs, UI/UX, and Git/GitHub.</p>
+                </div>
+              </div>
+              <div class="highlight-box">
+                <span class="highlight-icon" aria-hidden="true">&#128187;</span>
+                <div>
+                  <strong>CodeAlpha Internship (1 Month)</strong>
+                  <p>Completed an online Frontend Development internship focused on responsive UI architecture and website design.</p>
+                </div>
+              </div>
+              <div class="highlight-box">
+                <span class="highlight-icon" aria-hidden="true">&#129302;</span>
+                <div>
+                  <strong>Industry Hackathon (March 2025)</strong>
+                  <p>Developed an AI-Powered Sign Language Translator to help bridge the communication gap for sign language users.</p>
+                </div>
+              </div>
+              <div class="highlight-box">
+                <span class="highlight-icon" aria-hidden="true">&#127891;</span>
+                <div>
+                  <strong>Web Dev &amp; LaTeX Workshop (Feb 2026)</strong>
+                  <p>Hands-on training at Vidyalankar Polytechnic covering HTML, CSS, JS, APIs, Tailwind CSS, Git, and LaTeX.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-side reveal">
+            <div class="info-panel">
+              <h3 class="panel-heading">Personal Details</h3>
+              <dl class="profile-facts">
+                <div class="fact-row">
+                  <dt>Full Name</dt>
+                  <dd>Kalaivani Murugan</dd>
+                </div>
+                <div class="fact-row">
+                  <dt>Email</dt>
+                  <dd>kalaivanimurugan63@gmail.com</dd>
+                </div>
+                <div class="fact-row">
+                  <dt>Phone</dt>
+                  <dd>+91 8976234381</dd>
+                </div>
+                <div class="fact-row">
+                  <dt>Location</dt>
+                  <dd>Sion Koliwada, Mumbai-22</dd>
+                </div>
+                <div class="fact-row">
+                  <dt>Languages</dt>
+                  <dd>English, Hindi, Marathi, Tamil</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="info-panel">
+              <h3 class="panel-heading">Certificates &amp; Recognition</h3>
+              <ul class="workflow-list">
+                <li><span class="step-num">01</span> Web Development Internship &mdash; A2Tech Consultants</li>
+                <li><span class="step-num">02</span> Frontend Development Internship &mdash; CodeAlpha</li>
+                <li><span class="step-num">03</span> Web Dev &amp; LaTeX Workshop &mdash; Vidyalankar Polytechnic</li>
+                <li><span class="step-num">04</span> Machine Learning / Malware Detection Research Paper</li>
+                <li><span class="step-num">05</span> Industry Hackathon Participation &mdash; March 2025</li>
+                <li><span class="step-num">06</span> Intro to Artificial Intelligence, Java &amp; C++ Courses</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATION SECTION -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Education</span>
+          <h2 class="section-title">Academic background &amp; milestones</h2>
+          <p class="section-subtitle">
+            Strong Computer Science Diploma foundation advancing into Artificial Intelligence &amp; Data Science.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-period">Currently Pursuing</span>
+                <span class="timeline-badge badge-accent">Bachelor&apos;s Degree</span>
+              </div>
+              <h3 class="timeline-title">Bachelor of Technology (B.Tech) in Artificial Intelligence &amp; Data Science</h3>
+              <p class="timeline-org">SIES Graduate School of Technology, Nerul</p>
+              <p class="timeline-desc">
+                Pursuing undergraduate engineering in AI &amp; Data Science while applying full-stack web engineering, API design, and machine learning concepts in hackathons and real-world projects.
+              </p>
+              <div class="tag-row">
+                <span class="chip">Artificial Intelligence</span>
+                <span class="chip">Data Science</span>
+                <span class="chip">Full-Stack Web Dev</span>
+                <span class="chip">Database Systems</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-period">Completed</span>
+                <span class="timeline-badge">First Class with Distinction &mdash; 87%</span>
+              </div>
+              <h3 class="timeline-title">Diploma in Computer Science Engineering</h3>
+              <p class="timeline-org">Vidyalankar Polytechnic &bull; Score: 87% (First Class with Distinction)</p>
+              <p class="timeline-desc">
+                Built core foundations in programming, web development, databases, and software engineering. Authored and published a research paper for the final-year diploma project <em>Sentrix — Malware Detection Using Machine Learning</em>.
+              </p>
+              <div class="tag-row">
+                <span class="chip">Computer Science</span>
+                <span class="chip">C / C++ / Java</span>
+                <span class="chip">MySQL</span>
+                <span class="chip">Machine Learning Project</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-period">2021 &mdash; 2022</span>
+                <span class="timeline-badge">SSC Board &mdash; 78.80%</span>
+              </div>
+              <h3 class="timeline-title">Secondary School Certificate (SSC Board Examination)</h3>
+              <p class="timeline-org">People&apos;s Welfare Society High School &bull; Score: 78.80%</p>
+              <p class="timeline-desc">
+                Completed secondary education with strong analytical and problem-solving fundamentals before pursuing Computer Science Engineering.
+              </p>
+              <div class="tag-row">
+                <span class="chip">SSC 2021&ndash;22</span>
+                <span class="chip">78.80%</span>
+                <span class="chip">Mathematics &amp; Science</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Technical Skills</span>
+          <h2 class="section-title">Full-stack &amp; programming toolkit</h2>
+          <p class="section-subtitle">
+            Filter by category to explore my frontend, backend, database, programming, and AI skills.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter technical skills by category">
+          <button type="button" class="filter-btn active" data-skill-filter="all" role="tab" aria-selected="true">All Skills</button>
+          <button type="button" class="filter-btn" data-skill-filter="frontend" role="tab" aria-selected="false">Frontend &amp; UI</button>
+          <button type="button" class="filter-btn" data-skill-filter="backend" role="tab" aria-selected="false">Backend &amp; DB</button>
+          <button type="button" class="filter-btn" data-skill-filter="programming" role="tab" aria-selected="false">Languages &amp; AI</button>
+          <button type="button" class="filter-btn" data-skill-filter="tools" role="tab" aria-selected="false">Workflow &amp; Tools</button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Frontend -->
+          <article class="skill-card reveal" data-skill-category="frontend">
+            <div class="skill-head">
+              <span class="skill-icon">HC</span>
+              <div>
+                <h3>HTML5 &amp; CSS3</h3>
+                <span class="skill-cat">Frontend</span>
+              </div>
+              <span class="skill-pct">92%</span>
+            </div>
+            <p>Semantic page structure, responsive Flexbox/Grid layouts, and accessible forms.</p>
+            <div class="progress-track" aria-hidden="true"><div class="progress-fill" style="--pct: 92%"></div></div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="frontend">
+            <div class="skill-head">
+              <span class="skill-icon">JS</span>
+              <div>
+                <h3>JavaScript (ES6+)</h3>
+                <span class="skill-cat">Frontend</span>
+              </div>
+              <span class="skill-pct">88%</span>
+            </div>
+            <p>DOM manipulation, interactive UI components, client validation, and Fetch API calls.</p>
+            <div class="progress-track" aria-hidden="true"><div class="progress-fill" style="--pct: 88%"></div></div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="frontend">
+            <div class="skill-head">
+              <span class="skill-icon">RE</span>
+              <div>
+                <h3>React.js</h3>
+                <span class="skill-cat">Frontend</span>
+              </div>
+              <span class="skill-pct">85%</span>
+            </div>
+            <p>Reusable component architectures, state-driven marketplaces, and dynamic views.</p>
+            <div class="progress-track" aria-hidden="true"><div class="progress-fill" style="--pct: 85%"></div></div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="frontend">
+            <div class="skill-head">
+              <span class="skill-icon">TW</span>
+              <div>
+                <h3>Tailwind CSS &amp; Bootstrap</h3>
+                <span class="skill-cat">Frontend</span>
+              </div>
+              <span class="skill-pct">86%</span>
+            </div>
+            <p>Rapid utility-first styling with Tailwind CSS and responsive Bootstrap components.</p>
+            <div class="progress-track" aria-hidden="true"><div class="progress-fill" style="--pct: 86%"></div></div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="frontend">
+            <div class="skill-head">
+              <span class="skill-icon">UX</span>
+              <div>
+                <h3>UI/UX &amp; Web Design</h3>
+                <span class="skill-cat">Frontend</span>
+              </div>
+              <span class="skill-pct">84%</span>
+            </div>
+            <p>User-friendly interfaces, clean visual hierarchy, and mobile-first responsiveness.</p>
+            <div class="progress-track" aria-hidden="true"><div class="progress-fill" style="--pct: 84%"></div></div>
+          </article>
+
+          <!-- Backend & DB -->
+          <article class="skill-card reveal" data-skill-category="backend">
+            <div class="skill-head">
+              <span class="skill-icon">ND</span>
+              <div>
+                <h3>Node.js &amp; Express.js</h3>
+                <span class="skill-cat">Backend</span>
+              </div>
+              <span class="skill-pct">84%</span>
+            </div>
+            <p>Building scalable backend servers, routing, request validation, and marketplace logic.</p>
+            <div class="progress-track" aria-hidden="true"><div class="progress-fill" style="--pct: 84%"></div></div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="backend">
+            <div class="skill-head">
+              <span class="skill-icon">AP</span>
+              <div>
+                <h3>REST API Integration</h3>
+                <span class="skill-cat">Backend</span>
+              </div>
+              <span class="skill-pct">86%</span>
+            </div>
+            <p>Connecting frontend applications cleanly to backend JSON services and external APIs.</p>
+            <div class="progress-track" aria-hidden="true"><div class="progress-fill" style="--pct: 86%"></div></div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="backend">
+            <div class="skill-head">
+              <span class="skill-icon">DB</span>
+              <div>
+                <h3>MySQL Database</h3>
+                <span class="skill-cat">Database</span>
+              </div>
+              <span class="skill-pct">82%</span>
+            </div>
+            <p>Relational schema modeling, structured queries, and persistent booking/user data.</p>
+            <div class="progress-track" aria-hidden="true"><div class="progress-fill" style="--pct: 82%"></div></div>
+          </article>
+
+          <!-- Programming & AI -->
+          <article class="skill-card reveal" data-skill-category="programming">
+            <div class="skill-head">
+              <span class="skill-icon">CP</span>
+              <div>
+                <h3>C Programming &amp; C++ (Basic)</h3>
+                <span class="skill-cat">Programming</span>
+              </div>
+              <span class="skill-pct">80%</span>
+            </div>
+            <p>Procedural problem solving, memory fundamentals, and object-oriented basics in C++.</p>
+            <div class="progress-track" aria-hidden="true"><div class="progress-fill" style="--pct: 80%"></div></div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="programming">
+            <div class="skill-head">
+              <span class="skill-icon">JV</span>
+              <div>
+                <h3>Java (Basic)</h3>
+                <span class="skill-cat">Programming</span>
+              </div>
+              <span class="skill-pct">76%</span>
+            </div>
+            <p>Core object-oriented programming concepts and certified online Java coursework.</p>
+            <div class="progress-track" aria-hidden="true"><div class="progress-fill" style="--pct: 76%"></div></div>
+          </article>
+
+          <article class="skill-card reveal" data-skill-category="programming">
+            <div class="skill-head">
+              <span class="skill-icon">ML</span>
+              <div>
+                <h3>Machine Learning (Basic)</h3>
+                <span class="skill-cat">AI &amp; ML</span>
+              </div>
+              <span class="skill-pct">78%</span>
+            </div>
+            <p>Malware classification modeling, AI-powered hackathon prototyping, and research.</p>
+            <div class="progress-track" aria-hidden="true"><div class="progress-fill" style="--pct: 78%"></div></div>
+          </article>
+
+          <!-- Tools -->
+          <article class="skill-card reveal" data-skill-category="tools">
+            <div class="skill-head">
+              <span class="skill-icon">GT</span>
+              <div>
+                <h3>Git, GitHub &amp; LaTeX</h3>
+                <span class="skill-cat">Tools</span>
+              </div>
+              <span class="skill-pct">88%</span>
+            </div>
+            <p>Version control, team collaboration on GitHub, and technical documentation in LaTeX.</p>
+            <div class="progress-track" aria-hidden="true"><div class="progress-fill" style="--pct: 88%"></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROJECTS SECTION -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Projects</span>
+          <h2 class="section-title">Featured web &amp; AI projects</h2>
+          <p class="section-subtitle">
+            Click any project&apos;s Details button to inspect architecture notes, stack, and outcomes.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-project-filter="all" role="tab" aria-selected="true">All Projects</button>
+          <button type="button" class="filter-btn" data-project-filter="fullstack" role="tab" aria-selected="false">Full Stack</button>
+          <button type="button" class="filter-btn" data-project-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+          <button type="button" class="filter-btn" data-project-filter="ai-ml" role="tab" aria-selected="false">AI / ML</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid" aria-live="polite">
+          <!-- Rendered dynamically by js/main.js from /api/projects (with static fallback) -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Contact</span>
+          <h2 class="section-title">Let&apos;s connect &amp; collaborate</h2>
+          <p class="section-subtitle">
+            Send a message through the full-stack contact form or connect directly via email, phone, GitHub, or LinkedIn.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <h3>Direct Channels</h3>
+              <p class="contact-lead">
+                Open to Web Development internships, full-stack projects, and AI &amp; Data Science collaborations.
+              </p>
+
+              <div class="contact-methods">
+                <div class="method-item">
+                  <div class="method-icon" aria-hidden="true">@</div>
+                  <div class="method-body">
+                    <span class="method-label">Email</span>
+                    <a href="mailto:kalaivanimurugan63@gmail.com" class="method-value">kalaivanimurugan63@gmail.com</a>
+                  </div>
+                  <button type="button" class="copy-mini-btn" data-copy="kalaivanimurugan63@gmail.com" aria-label="Copy email address">
+                    Copy
+                  </button>
+                </div>
+
+                <div class="method-item">
+                  <div class="method-icon" aria-hidden="true">PH</div>
+                  <div class="method-body">
+                    <span class="method-label">Phone</span>
+                    <a href="tel:+918976234381" class="method-value">+91 8976234381</a>
+                  </div>
+                  <button type="button" class="copy-mini-btn" data-copy="8976234381" aria-label="Copy phone number">
+                    Copy
+                  </button>
+                </div>
+
+                <div class="method-item">
+                  <div class="method-icon" aria-hidden="true">GH</div>
+                  <div class="method-body">
+                    <span class="method-label">GitHub</span>
+                    <a href="https://github.com/kalaiiii564" target="_blank" rel="noopener noreferrer" class="method-value">github.com/kalaiiii564</a>
+                  </div>
+                </div>
+
+                <div class="method-item">
+                  <div class="method-icon" aria-hidden="true">IN</div>
+                  <div class="method-body">
+                    <span class="method-label">LinkedIn</span>
+                    <a href="https://www.linkedin.com/in/kalaivani-murugan-90285636b" target="_blank" rel="noopener noreferrer" class="method-value">linkedin.com/in/kalaivani-murugan-90285636b</a>
+                  </div>
+                </div>
+
+                <div class="method-item">
+                  <div class="method-icon" aria-hidden="true">&#9673;</div>
+                  <div class="method-body">
+                    <span class="method-label">Location</span>
+                    <span class="method-value">Sion Koliwada, Mumbai-22</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="backend-note" id="backendModeNote">
+                Checking full-stack backend connection...
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Your Name</label>
+                <input type="text" id="contactName" name="name" placeholder="e.g. Priya Sharma" autocomplete="name" required minlength="2" maxlength="80" />
+                <span class="field-error" id="errorName" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="contactEmail">Email Address</label>
+                <input type="email" id="contactEmail" name="email" placeholder="e.g. priya@company.com" autocomplete="email" required maxlength="120" />
+                <span class="field-error" id="errorEmail" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">Subject</label>
+              <input type="text" id="contactSubject" name="subject" placeholder="Internship opportunity / Project collaboration" required minlength="3" maxlength="120" />
+              <span class="field-error" id="errorSubject" role="alert"></span>
+            </div>
+
+            <div class="form-group">
+              <div class="label-row">
+                <label for="contactMessage">Message</label>
+                <span class="char-counter" id="charCounter">0 / 2000</span>
+              </div>
+              <textarea id="contactMessage" name="message" rows="5" placeholder="Share details about your opportunity or project..." required minlength="10" maxlength="2000"></textarea>
+              <span class="field-error" id="errorMessage" role="alert"></span>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-block" id="submitContactBtn">
+                <span class="btn-label">Send Message</span>
+              </button>
+            </div>
+
+            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="brand-text">Kalaivani<span class="brand-accent">.dev</span></span>
+        <p>&copy; <span id="currentYear"></span> Kalaivani Murugan &bull; Sion Koliwada, Mumbai-22 &bull; Built with HTML, CSS, JS &amp; Node.js.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Scroll back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Project Architecture Modal -->
+  <div class="modal-backdrop" id="projectModalBackdrop" hidden>
+    <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow" id="modalProjectCategory">Full Stack</span>
+          <h3 id="modalProjectTitle">Project Title</h3>
+        </div>
+        <button type="button" class="icon-btn" id="closeProjectModal" aria-label="Close project details">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalProjectBody"></div>
+    </div>
+  </div>
+
+  <!-- Interactive Resume Modal -->
+  <div class="modal-backdrop" id="resumeModalBackdrop" hidden>
+    <div class="modal modal-lg" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+      <div class="modal-header no-print">
+        <div>
+          <span class="modal-eyebrow">Curriculum Vitae</span>
+          <h3 id="resumeModalTitle">Kalaivani Murugan &mdash; Resume</h3>
+        </div>
+        <div class="modal-header-actions">
+          <button type="button" class="btn btn-sm btn-primary" id="printResumeBtn">Print / Save PDF</button>
+          <button type="button" class="icon-btn" id="closeResumeModal" aria-label="Close resume preview">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="modal-body resume-sheet">
+        <div class="resume-banner">
+          <div>
+            <h2>Kalaivani Murugan</h2>
+            <p>B.Tech AI &amp; DS Student | Web Developer</p>
+          </div>
+          <div class="resume-contact-line">
+            <span>kalaivanimurugan63@gmail.com</span>
+            <span>+91 8976234381</span>
+            <span>github.com/kalaiiii564</span>
+            <span>Sion Koliwada, Mumbai-22</span>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <h4>Profile</h4>
+          <p>Passionate Web Developer and aspiring AI &amp; Data Science professional with practical experience in frontend and backend development, API integration, database management, and version control.</p>
+        </div>
+
+        <div class="resume-section">
+          <h4>Work Experience &amp; Hackathons</h4>
+          <div class="resume-row">
+            <strong>A2Tech Consultants, Kalyan &mdash; Web Development Internship</strong>
+            <span>3 Months (2025)</span>
+          </div>
+          <p class="resume-sub">Developed the A2Tech Consultants website using HTML, CSS, JavaScript, Bootstrap, REST API integration, UI/UX design, and Git/GitHub.</p>
+
+          <div class="resume-row" style="margin-top: 10px;">
+            <strong>CodeAlpha &mdash; Frontend Development Internship</strong>
+            <span>1 Month (Online)</span>
+          </div>
+          <p class="resume-sub">Gained hands-on experience in responsive frontend development and website design.</p>
+
+          <div class="resume-row" style="margin-top: 10px;">
+            <strong>Industry Hackathon &mdash; AI-Powered Sign Language Translator</strong>
+            <span>March 2025</span>
+          </div>
+          <p class="resume-sub">Developed an AI-Powered Sign Language Translator to help bridge the communication gap between sign language users and others.</p>
+        </div>
+
+        <div class="resume-section">
+          <h4>Education</h4>
+          <div class="resume-row">
+            <strong>B.Tech in Artificial Intelligence &amp; Data Science &mdash; SIES Graduate School of Technology, Nerul</strong>
+            <span>Pursuing</span>
+          </div>
+          <div class="resume-row" style="margin-top: 6px;">
+            <strong>Diploma in Computer Science Engineering &mdash; Vidyalankar Polytechnic</strong>
+            <span>87% (Distinction)</span>
+          </div>
+          <div class="resume-row" style="margin-top: 6px;">
+            <strong>SSC Board Examination &mdash; People&apos;s Welfare Society High School</strong>
+            <span>78.80% (2021&ndash;22)</span>
+          </div>
+        </div>
+
+        <div class="resume-section">
+          <h4>Technical Skills &amp; Languages</h4>
+          <p><strong>Web &amp; Backend:</strong> HTML, CSS, JavaScript, React.js, Tailwind CSS, Bootstrap (Basic), Node.js, Express.js, REST API Integration, MySQL, UI/UX Design</p>
+          <p><strong>Programming &amp; AI:</strong> C, C++ (Basic), Java (Basic), Machine Learning (Basic), Git &amp; GitHub</p>
+          <p><strong>Spoken Languages:</strong> English, Hindi, Marathi, Tamil</p>
+        </div>
+
+        <div class="resume-section">
+          <h4>Key Projects &amp; Certificates</h4>
+          <ul>
+            <li><strong>Feastora:</strong> Two-sided Event Catering Marketplace using React.js, Tailwind CSS, Node.js, Express.js, and MySQL.</li>
+            <li><strong>Sentrix:</strong> Malware Detection Using Machine Learning (Diploma capstone + published research paper).</li>
+            <li><strong>Websites:</strong> A2Tech Consultants Website, Vidyalankar Polytechnic Replica Website, and Full-Stack Personal Portfolio.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

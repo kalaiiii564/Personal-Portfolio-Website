@@ -1,0 +1,110 @@
+[
+  {
+    "id": "feastora-marketplace",
+    "title": "Feastora — Event Catering Marketplace",
+    "category": "fullstack",
+    "categoryLabel": "Full Stack",
+    "badge": "Featured",
+    "accent": "emerald",
+    "summary": "Two-sided marketplace connecting event organizers with catering service providers, featuring listings, bookings, and packages.",
+    "description": "Full-stack web marketplace built to streamline event catering discovery and booking. Connects event organizers directly with verified catering providers through structured packages, availability workflows, and direct communication.",
+    "architecture": [
+      "Responsive React.js and Tailwind CSS frontend delivering fast filtering across caterer listings and custom meal packages.",
+      "Node.js and Express.js REST API managing user workflows, booking requests, and service provider endpoints.",
+      "Relational MySQL database storing caterer profiles, package tiers, event bookings, and organizer inquiries."
+    ],
+    "techStack": ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MySQL", "REST API"],
+    "metrics": "Two-Sided Marketplace • MySQL Schema",
+    "repoUrl": "https://github.com/kalaiiii564"
+  },
+  {
+    "id": "sentrix-malware-ml",
+    "title": "Sentrix — Malware Detection Using Machine Learning",
+    "category": "ai-ml",
+    "categoryLabel": "AI / ML",
+    "badge": "Published Paper",
+    "accent": "violet",
+    "summary": "Final-year diploma project classifying malicious software using machine learning models, backed by a published research paper.",
+    "description": "Designed and implemented a machine learning-based malware classification pipeline as a final-year Diploma capstone project at Vidyalankar Polytechnic. Evaluated feature extraction and classification accuracy, culminating in a published research paper and certification.",
+    "architecture": [
+      "Preprocessed executable feature datasets and normalized behavioral indicators for model training.",
+      "Trained and evaluated supervised Machine Learning models for accurate malware vs. benign classification.",
+      "Documented methodology, experimental metrics, and findings in a published research paper."
+    ],
+    "techStack": ["Machine Learning", "Python", "Classification Models", "Data Analysis"],
+    "metrics": "Published Research Paper • Diploma Capstone",
+    "repoUrl": "https://github.com/kalaiiii564"
+  },
+  {
+    "id": "sign-language-translator",
+    "title": "AI-Powered Sign Language Translator",
+    "category": "ai-ml",
+    "categoryLabel": "AI / ML",
+    "badge": "Hackathon 2025",
+    "accent": "cyan",
+    "summary": "Built at the March 2025 Industry Hackathon to help bridge the communication gap between sign language users and others.",
+    "description": "Rapidly prototyped an AI-assisted sign language translation solution during the March 2025 Industry Hackathon, focusing on accessible human-computer interaction and real-time usability.",
+    "architecture": [
+      "Designed an intuitive web interface for capturing and displaying translated sign gestures clearly.",
+      "Integrated ML-driven gesture recognition logic with low-latency feedback for live communication.",
+      "Collaborated under hackathon time constraints using Git and GitHub for rapid iteration."
+    ],
+    "techStack": ["Machine Learning", "Web Development", "JavaScript", "UI/UX Design", "Git"],
+    "metrics": "Industry Hackathon • March 2025",
+    "repoUrl": "https://github.com/kalaiiii564"
+  },
+  {
+    "id": "a2tech-consultants-web",
+    "title": "A2Tech Consultants Official Website",
+    "category": "fullstack",
+    "categoryLabel": "Full Stack",
+    "badge": "Internship Build",
+    "accent": "amber",
+    "summary": "Production responsive website developed during a 3-month Web Development Internship at A2Tech Consultants, Kalyan.",
+    "description": "Engineered the official A2Tech Consultants website during a 3-month internship in 2025, combining responsive UI/UX design with REST API integration and collaborative Git/GitHub workflows.",
+    "architecture": [
+      "Crafted responsive layouts using HTML, CSS, JavaScript, and Bootstrap for cross-device compatibility.",
+      "Integrated REST APIs to connect frontend service forms and dynamic sections cleanly.",
+      "Maintained clean commit history and team collaboration via Git and GitHub."
+    ],
+    "techStack": ["HTML5", "CSS3", "JavaScript", "Bootstrap", "REST API", "Git & GitHub"],
+    "metrics": "3-Month Internship • Production Site",
+    "repoUrl": "https://github.com/kalaiiii564"
+  },
+  {
+    "id": "vidyalankar-replica",
+    "title": "Vidyalankar Polytechnic Replica Website",
+    "category": "frontend",
+    "categoryLabel": "Frontend",
+    "badge": "UI Engineering",
+    "accent": "cyan",
+    "summary": "Responsive college website replica built from scratch using semantic HTML, CSS, and interactive JavaScript.",
+    "description": "Recreated the multi-page layout and information architecture of the Vidyalankar Polytechnic website to practice structured navigation, responsive grids, and clean UI typography.",
+    "architecture": [
+      "Built multi-section academic, department, and notice layouts using semantic HTML5 and CSS Grid/Flexbox.",
+      "Implemented responsive navigation and interactive page components with vanilla JavaScript.",
+      "Optimized layout consistency across desktop and mobile viewports."
+    ],
+    "techStack": ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+    "metrics": "Multi-Section UI • Mobile Responsive",
+    "repoUrl": "https://github.com/kalaiiii564"
+  },
+  {
+    "id": "personal-portfolio-fullstack",
+    "title": "Full-Stack Personal Portfolio Website",
+    "category": "fullstack",
+    "categoryLabel": "Full Stack",
+    "badge": "Current Build",
+    "accent": "emerald",
+    "summary": "Interactive personal portfolio built with HTML, CSS, JavaScript, and a Node.js REST API for projects and contact persistence.",
+    "description": "Engineered a responsive full-stack portfolio featuring Home, About Me, Education, Technical Skills, Projects, and Contact sections, paired with a Node.js backend that serves project JSON and validates/stores contact inquiries.",
+    "architecture": [
+      "Semantic HTML5, custom CSS theme tokens (Dark/Light), and modular ES6+ JavaScript interactivity.",
+      "Zero-dependency Node.js HTTP server exposing /api/health, /api/projects, and /api/contact.",
+      "Graceful static fallback ensures full functionality both via Node server and direct browser preview."
+    ],
+    "techStack": ["HTML5", "CSS3", "JavaScript", "Node.js", "REST API", "JSON"],
+    "metrics": "Full-Stack Architecture • Accessible UI",
+    "repoUrl": "https://github.com/kalaiiii564"
+  }
+]
